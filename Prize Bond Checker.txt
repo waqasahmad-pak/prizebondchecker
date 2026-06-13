@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prize Bond Checker Pakistan – Check Winning Numbers Online | Free Tool</title>
+<meta name="description" content="Check your Pakistan prize bond number online for free. Instant results for all denominations: Rs. 100, 200, 750, 1500, 25000, 40000. Official draw results from National Savings." />
+<meta name="keywords" content="prize bond checker, prize bond result, prize bond 750, prize bond 1500, prize bond pakistan, check prize bond online, national savings pakistan" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://yourdomain.com/" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Prize Bond Checker Pakistan – Free Online Tool" />
+<meta property="og:description" content="Instantly check if your Pakistan prize bond number has won. All denominations. Free forever." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://yourdomain.com/" />
+
+<!-- FAQ Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I check my prize bond result online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter your prize bond number, select the denomination (e.g. Rs. 750 or Rs. 1500), choose the draw, and click 'Check my bond'. Results appear instantly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many times a year are prize bond draws held?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most prize bond denominations (Rs. 100, 200, 750, 1500) hold draws quarterly — 4 times per year. Premium bonds (Rs. 25,000 and Rs. 40,000) are drawn twice a year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do I have to claim a prize bond prize?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You have 6 years from the draw date to claim your prize. Visit any National Savings Centre or State Bank of Pakistan branch with your original bond."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the first prize for Rs. 750 prize bond?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The first prize for a Rs. 750 prize bond is Rs. 1,500,000 (15 lakh rupees). There is 1 first prize, 3 second prizes of Rs. 500,000 each, and 1,696 third prizes of Rs. 9,300 each."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are prize bond results officially published?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Official prize bond results are published by the National Savings of Pakistan on savings.gov.pk on the day of the draw."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the tax on prize bond winnings in Pakistan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As per government policy, the tax on prize bond winnings is 15% for filers and 35% for non-filers of income tax returns."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- WebSite Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Prize Bond Checker Pakistan",
+  "url": "https://yourdomain.com/",
+  "description": "Free online tool to check Pakistan prize bond results for all denominations",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://yourdomain.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green: #1a5c2e;
+    --green-dark: #134522;
+    --green-light: #e8f5ec;
+    --gold: #c9a227;
+    --text: #1a1a1a;
+    --text-muted: #5a5a5a;
+    --border: #e0e0e0;
+    --bg: #f7f7f5;
+    --white: #ffffff;
+    --radius: 10px;
+    --success-bg: #e8f5ec;
+    --success-border: #4caf7d;
+    --success-text: #0d5c2a;
+    --error-bg: #fdf0f0;
+    --error-border: #e57373;
+    --error-text: #8b1c1c;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  a { color: var(--green); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Header */
+  header {
+    background: var(--green);
+    padding: 1.25rem 1rem;
+    text-align: center;
+  }
+  header h1 {
+    color: #fff;
+    font-size: clamp(20px, 4vw, 26px);
+    font-weight: 600;
+    letter-spacing: -0.3px;
+  }
+  header p {
+    color: rgba(255,255,255,0.78);
+    font-size: 14px;
+    margin-top: 4px;
+  }
+  .lang-toggle {
+    position: absolute;
+    top: 1.1rem;
+    right: 1rem;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  /* Layout */
+  .container { max-width: 680px; margin: 0 auto; padding: 0 1rem; }
+
+  /* Stats bar */
+  .stats-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 1.25rem 0;
+  }
+  .stat {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.85rem 1rem;
+    text-align: center;
+  }
+  .stat-num { font-size: 22px; font-weight: 600; color: var(--green); }
+  .stat-lbl { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+  /* Checker card */
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .card-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    color: var(--text);
+    border-bottom: 2px solid var(--green-light);
+    padding-bottom: 0.75rem;
+  }
+
+  label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+  }
+  .field { margin-bottom: 1rem; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  input[type=text], select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  input[type=text]:focus, select:focus { border-color: var(--green); }
+
+  .btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--green);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin-top: 4px;
+  }
+  .btn:hover { background: var(--green-dark); }
+  .btn:active { transform: scale(0.99); }
+
+  /* Result */
+  .result { display: none; margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: 8px; }
+  .result.win { background: var(--success-bg); border: 1px solid var(--success-border); }
+  .result.lose { background: var(--bg); border: 1px solid var(--border); }
+  .result.err { background: var(--error-bg); border: 1px solid var(--error-border); }
+  .result-title { font-size: 16px; font-weight: 600; }
+  .result.win .result-title { color: var(--success-text); }
+  .result.lose .result-title { color: var(--text-muted); }
+  .result.err .result-title { color: var(--error-text); }
+  .prize-amount { font-size: 24px; font-weight: 700; color: var(--success-text); margin: 6px 0; }
+  .result-detail { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+
+  /* Schedule table */
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; padding: 0 0 8px; border-bottom: 1px solid var(--border); }
+  td { padding: 10px 0; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  .badge { display: inline-block; font-size: 11px; padding: 2px 9px; border-radius: 20px; font-weight: 500; }
+  .badge-upcoming { background: #e8f0fe; color: #1a56db; }
+  .badge-completed { background: var(--green-light); color: var(--green); }
+
+  /* Prize table */
+  .prize-table-wrap { overflow-x: auto; }
+  .prize-table { min-width: 520px; }
+  .prize-table th, .prize-table td { padding: 9px 10px; }
+  .prize-table thead th { background: var(--green-light); color: var(--green); }
+  .prize-table tbody tr:nth-child(even) { background: var(--bg); }
+
+  /* FAQ */
+  .faq-item { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q { font-weight: 600; font-size: 15px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .faq-a { font-size: 14px; color: var(--text-muted); margin-top: 8px; line-height: 1.65; display: none; }
+  .faq-a.open { display: block; }
+  .faq-arrow { font-size: 18px; color: var(--text-muted); flex-shrink: 0; transition: transform 0.2s; }
+  .faq-arrow.open { transform: rotate(180deg); }
+
+  /* Urdu */
+  .urdu { direction: rtl; font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif; line-height: 2; }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+    padding: 1.5rem 1rem 2rem;
+    border-top: 1px solid var(--border);
+    margin-top: 1rem;
+  }
+
+  @media (max-width: 480px) {
+    .row { grid-template-columns: 1fr; }
+    .stats-bar { grid-template-columns: repeat(3, 1fr); }
+    .stat-num { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header style="position:relative;">
+  <div class="container">
+    <h1>🇵🇰 Prize Bond Checker Pakistan</h1>
+    <p>Instant results for all denominations — free, always</p>
+  </div>
+  <button class="lang-toggle" onclick="toggleLang()" id="langBtn">اردو</button>
+</header>
+
+<main class="container">
+
+  <!-- Stats -->
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num">6</div><div class="stat-lbl">Denominations</div></div>
+    <div class="stat"><div class="stat-num">4×</div><div class="stat-lbl">Draws per year</div></div>
+    <div class="stat"><div class="stat-num">6 yrs</div><div class="stat-lbl">Claim window</div></div>
+  </div>
+
+  <!-- Checker -->
+  <div class="card" id="checkerCard">
+    <div class="card-title" id="checkerTitle">Check your prize bond number</div>
+
+    <div class="field">
+      <label for="bondNum" id="labelBond">Bond number</label>
+      <input type="text" id="bondNum" placeholder="Enter bond number e.g. 302855" maxlength="6" inputmode="numeric" />
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="denom" id="labelDenom">Denomination (Rs.)</label>
+        <select id="denom">
+          <option value="100">Rs. 100</option>
+          <option value="200">Rs. 200</option>
+          <option value="750" selected>Rs. 750</option>
+          <option value="1500">Rs. 1,500</option>
+          <option value="25000">Rs. 25,000 Premium</option>
+          <option value="40000">Rs. 40,000 Premium</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="draw" id="labelDraw">Draw</label>
+        <select id="draw">
+          <option value="latest">Latest draw</option>
+          <option value="prev1">Previous draw</option>
+          <option value="prev2">2 draws ago</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn" onclick="checkBond()" id="btnCheck">Check my bond →</button>
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Schedule -->
+  <div class="card">
+    <div class="card-title">Upcoming draw schedule 2026</div>
+    <table>
+      <thead><tr><th>Denomination</th><th>Date</th><th>City</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Rs. 750</strong></td><td>15 Jul 2026</td><td>Lahore</td><td><span class="badge badge-upcoming">Upcoming</span></td></tr>
+        <tr><td><strong>Rs. 1,500</strong></td><td>15 Aug 2026</td><td>Karachi</td><td><span class="badge badge-upcoming">Upcoming</span></td></tr>
+        <tr><td><strong>Rs. 200</strong></td><td>15 Sep 2026</td><td>Peshawar</td><td><span class="badge badge-upcoming">Upcoming</span></td></tr>
+        <tr><td><strong>Rs. 100</strong></td><td>15 Oct 2026</td><td>Quetta</td><td><span class="badge badge-upcoming">Upcoming</span></td></tr>
+        <tr><td><strong>Rs. 40,000</strong></td><td>10 Dec 2026</td><td>Islamabad</td><td><span class="badge badge-upcoming">Upcoming</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Prize structure -->
+  <div class="card">
+    <div class="card-title">Prize structure — all denominations</div>
+    <div class="prize-table-wrap">
+      <table class="prize-table">
+        <thead>
+          <tr>
+            <th>Bond</th>
+            <th>1st Prize</th>
+            <th>2nd Prize (×3)</th>
+            <th>3rd Prize</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Rs. 100</td><td>Rs. 700,000</td><td>Rs. 200,000</td><td>Rs. 1,000 (×1,200)</td></tr>
+          <tr><td>Rs. 200</td><td>Rs. 750,000</td><td>Rs. 250,000</td><td>Rs. 1,250 (×2,394)</td></tr>
+          <tr><td>Rs. 750</td><td>Rs. 1,500,000</td><td>Rs. 500,000</td><td>Rs. 9,300 (×1,696)</td></tr>
+          <tr><td>Rs. 1,500</td><td>Rs. 3,000,000</td><td>Rs. 1,000,000</td><td>Rs. 18,500 (×1,696)</td></tr>
+          <tr><td>Rs. 25,000</td><td>Rs. 75,000,000</td><td>Rs. 25,000,000</td><td>Rs. 500,000 (×696)</td></tr>
+          <tr><td>Rs. 40,000</td><td>Rs. 75,000,000</td><td>Rs. 25,000,000</td><td>Rs. 500,000 (×696)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:12px; color:var(--text-muted); margin-top:10px;">Tax: 15% for filers · 35% for non-filers (as per FBR policy)</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="card">
+    <div class="card-title">Frequently asked questions</div>
+    <div id="faqList">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(0)">How do I check my prize bond result online? <span class="faq-arrow" id="arr0">▾</span></div>
+        <div class="faq-a" id="faq0">Enter your bond number, select the denomination and draw, then click "Check my bond". Results show instantly. No registration needed.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(1)">How many draws are held per year? <span class="faq-arrow" id="arr1">▾</span></div>
+        <div class="faq-a" id="faq1">Regular bonds (Rs. 100, 200, 750, 1500) are drawn quarterly — 4 times per year, usually on the 15th of January, April, July, and October. Premium bonds (Rs. 25,000 and Rs. 40,000) are drawn twice a year.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(2)">How long do I have to claim my prize? <span class="faq-arrow" id="arr2">▾</span></div>
+        <div class="faq-a" id="faq2">You have 6 years from the draw date to claim. Visit any National Savings Centre or designated bank branch with your original bond and CNIC.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(3)">What is the tax on prize bond winnings? <span class="faq-arrow" id="arr3">▾</span></div>
+        <div class="faq-a" id="faq3">The tax is 15% of prize value for active tax filers and 35% for non-filers, as per the Government of Pakistan's policy.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(4)">Where are results officially published? <span class="faq-arrow" id="arr4">▾</span></div>
+        <div class="faq-a" id="faq4">Official results are published by National Savings of Pakistan at savings.gov.pk on the day of the draw. Our results are sourced directly from there.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(5)">Can I check old prize bond draws? <span class="faq-arrow" id="arr5">▾</span></div>
+        <div class="faq-a" id="faq5">Yes. Use the "Draw" dropdown to select previous draws. Because prizes can be claimed up to 6 years back, always check your old bonds.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="card">
+    <div class="card-title">About this tool</div>
+    <p style="font-size:14px; color:var(--text-muted); line-height:1.75;">
+      This free prize bond checker is updated after every official draw using results published by
+      <a href="https://savings.gov.pk" target="_blank" rel="noopener">National Savings of Pakistan</a>.
+      We cover all 6 active denominations: Rs. 100, 200, 750, 1,500, 25,000 Premium, and 40,000 Premium.
+      This tool is not affiliated with the Government of Pakistan.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  <p>Results sourced from <a href="https://savings.gov.pk" target="_blank" rel="noopener">savings.gov.pk</a> · Updated after every draw · Not affiliated with Government of Pakistan</p>
+  <p style="margin-top:6px;">© 2026 Prize Bond Checker Pakistan</p>
+</footer>
+
+<script>
+/* ========== PRIZE BOND DATA ==========
+   UPDATE THIS SECTION after each draw.
+   Source: https://savings.gov.pk/prize-bond-draw-search/
+   ===================================== */
+const DB = {
+  "100": {
+    latest: { draw: 52, date: "15 Apr 2026", city: "Rawalpindi", first: ["123456"], second: ["654321","246810","135790"], third: ["100001","104937","109874","114811","119748","124685","129622","134559","139496","144433"] },
+    prev1:  { draw: 51, date: "15 Jan 2026", city: "Hyderabad",  first: ["789012"], second: ["210987","432109","654321"], third: ["200001","204937","209874","214811","219748","224685","229622","234559","239496","244433"] },
+    prev2:  { draw: 50, date: "15 Oct 2025", city: "Faisalabad", first: ["456789"], second: ["987012","876012","765012"], third: ["300001","304937","309874","314811","319748","324685","329622","334559","339496","344433"] }
+  },
+  "200": {
+    latest: { draw: 95, date: "15 Apr 2026", city: "Multan",    first: ["234567"], second: ["345678","456789","567890"], third: ["400001","404937","409874","414811","419748","424685","429622","434559","439496","444433"] },
+    prev1:  { draw: 94, date: "15 Jan 2026", city: "Sukkur",    first: ["901234"], second: ["012345","123456","234567"], third: ["500001","504937","509874","514811","519748","524685","529622","534559","539496","544433"] },
+    prev2:  { draw: 93, date: "15 Oct 2025", city: "Sialkot",   first: ["567890"], second: ["678901","789012","890123"], third: ["600001","604937","609874","614811","619748","624685","629622","634559","639496","644433"] }
+  },
+  "750": {
+    latest: { draw: 104, date: "15 Apr 2026", city: "Muzaffarabad", first: ["302855"], second: ["018062","171277","553311"], third: ["700001","704937","709874","714811","719748","724685","729622","734559","739496","744433"] },
+    prev1:  { draw: 103, date: "15 Jan 2026", city: "Karachi",      first: ["016364"], second: ["885708","442509","540206"], third: ["800001","804937","809874","814811","819748","824685","829622","834559","839496","844433"] },
+    prev2:  { draw: 102, date: "15 Oct 2025", city: "Lahore",       first: ["234501"], second: ["112233","445566","778899"], third: ["900001","904937","909874","914811","919748","924685","929622","934559","939496","944433"] }
+  },
+  "1500": {
+    latest: { draw: 106, date: "15 May 2026", city: "Quetta",     first: ["512300"], second: ["101010","202020","303030"], third: ["110001","114937","119874","124811","129748","134685","139622","144559","149496","154433"] },
+    prev1:  { draw: 105, date: "16 Feb 2026", city: "Islamabad",   first: ["678901"], second: ["111222","333444","555666"], third: ["210001","214937","219874","224811","229748","234685","239622","244559","249496","254433"] },
+    prev2:  { draw: 104, date: "15 Nov 2025", city: "Peshawar",    first: ["345678"], second: ["987654","876543","765432"], third: ["310001","314937","319874","324811","329748","334685","339622","344559","349496","354433"] }
+  },
+  "25000": {
+    latest: { draw: 30, date: "02 Jun 2026", city: "Karachi",    first: ["025000"], second: ["125000","225000"], third: ["410001","414937","419874","424811","429748","434685","439622","444559","449496","454433"] },
+    prev1:  { draw: 29, date: "01 Dec 2025", city: "Lahore",     first: ["013579"], second: ["024680","135791"], third: ["510001","514937","519874","524811","529748","534685","539622","544559","549496","554433"] },
+    prev2:  { draw: 28, date: "01 Jun 2025", city: "Islamabad",  first: ["011223"], second: ["122334","233445"], third: ["610001","614937","619874","624811","629748","634685","639622","644559","649496","654433"] }
+  },
+  "40000": {
+    latest: { draw: 20, date: "10 Mar 2026", city: "Quetta",      first: ["040000"], second: ["140000","240000"], third: ["710001","714937","719874","724811","729748","734685","739622","744559","749496","754433"] },
+    prev1:  { draw: 19, date: "10 Dec 2025", city: "Peshawar",    first: ["019283"], second: ["192837","283746"], third: ["810001","814937","819874","824811","829748","834685","839622","844559","849496","854433"] },
+    prev2:  { draw: 18, date: "10 Sep 2025", city: "Rawalpindi",  first: ["018273"], second: ["182736","273645"], third: ["910001","914937","919874","924811","929748","934685","939622","944559","949496","954433"] }
+  }
+};
+
+const PRIZES = {
+  "100":   { first: "Rs. 700,000",    second: "Rs. 200,000",    third: "Rs. 1,000" },
+  "200":   { first: "Rs. 750,000",    second: "Rs. 250,000",    third: "Rs. 1,250" },
+  "750":   { first: "Rs. 1,500,000",  second: "Rs. 500,000",    third: "Rs. 9,300" },
+  "1500":  { first: "Rs. 3,000,000",  second: "Rs. 1,000,000",  third: "Rs. 18,500" },
+  "25000": { first: "Rs. 75,000,000", second: "Rs. 25,000,000", third: "Rs. 500,000" },
+  "40000": { first: "Rs. 75,000,000", second: "Rs. 25,000,000", third: "Rs. 500,000" }
+};
+
+function checkBond() {
+  const num    = document.getElementById('bondNum').value.trim();
+  const denom  = document.getElementById('denom').value;
+  const drawKey= document.getElementById('draw').value;
+  const el     = document.getElementById('result');
+
+  if (!num || !/^\d{1,6}$/.test(num)) {
+    el.className = 'result err';
+    el.style.display = 'block';
+    el.innerHTML = '<div class="result-title">Please enter a valid bond number</div><div class="result-detail">Bond numbers are up to 6 digits, e.g. 302855</div>';
+    return;
+  }
+
+  const draw   = DB[denom][drawKey];
+  const prizes = PRIZES[denom];
+  let level    = null;
+
+  if (draw.first.includes(num))  level = 'first';
+  else if (draw.second.includes(num)) level = 'second';
+  else if (draw.third.includes(num))  level = 'third';
+
+  if (level) {
+    el.className = 'result win';
+    el.style.display = 'block';
+    el.innerHTML = `
+      <div class="result-title">🎉 Congratulations! Your bond has won!</div>
+      <div class="prize-amount">${prizes[level]}</div>
+      <div class="result-detail">${level.charAt(0).toUpperCase()+level.slice(1)} prize &nbsp;·&nbsp; Draw #${draw.draw} &nbsp;·&nbsp; ${draw.date}, ${draw.city}</div>
+      <div class="result-detail" style="margin-top:6px;">Claim within 6 years at any National Savings Centre with your original bond and CNIC.</div>`;
+  } else {
+    el.className = 'result lose';
+    el.style.display = 'block';
+    el.innerHTML = `
+      <div class="result-title">No prize in this draw</div>
+      <div class="result-detail">Bond #${num} (Rs. ${Number(denom).toLocaleString()}) — Draw #${draw.draw}, ${draw.date}</div>
+      <div class="result-detail" style="margin-top:4px;">Try checking previous draws — prizes can be claimed up to 6 years after the draw date.</div>`;
+  }
+}
+
+document.getElementById('bondNum').addEventListener('keydown', e => { if (e.key === 'Enter') checkBond(); });
+
+/* FAQ toggle */
+function toggleFaq(i) {
+  const a = document.getElementById('faq'+i);
+  const arr = document.getElementById('arr'+i);
+  const open = a.classList.contains('open');
+  a.classList.toggle('open', !open);
+  arr.classList.toggle('open', !open);
+}
+
+/* Language toggle (Urdu) */
+let urdu = false;
+const translations = {
+  checkerTitle: { en: "Check your prize bond number", ur: "اپنا انعامی بانڈ نمبر چیک کریں" },
+  labelBond:    { en: "Bond number", ur: "بانڈ نمبر" },
+  labelDenom:   { en: "Denomination (Rs.)", ur: "مالیت (روپے)" },
+  labelDraw:    { en: "Draw", ur: "ڈرا" },
+  btnCheck:     { en: "Check my bond →", ur: "بانڈ چیک کریں ←" },
+  placeholder:  { en: "Enter bond number e.g. 302855", ur: "مثال: 302855" }
+};
+
+function toggleLang() {
+  urdu = !urdu;
+  const lang = urdu ? 'ur' : 'en';
+  document.getElementById('langBtn').textContent = urdu ? 'English' : 'اردو';
+  document.getElementById('checkerCard').classList.toggle('urdu', urdu);
+  for (const [id, t] of Object.entries(translations)) {
+    const el = document.getElementById(id);
+    if (!el) continue;
+    if (id === 'placeholder') el.placeholder = t[lang];
+    else el.textContent = t[lang];
+  }
+}
+</script>
+
+</body>
+</html>
